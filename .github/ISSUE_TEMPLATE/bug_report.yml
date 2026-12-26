@@ -1,0 +1,82 @@
+name: Bug report
+description: Something went wrong in 4 Source (crash, mission problem, launcher, antivirus ...)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The mod is in active development, every report with its log helps fix it.
+        The log is `%LOCALAPPDATA%\SourceGTA4\sourcegta4.log` (paste that path into the Explorer address bar).
+        After a crash attach `sourcegta4-crash.txt` too. If the game was started again after the problem, attach `sourcegta4-prev.log`.
+        Folder paths in these files may show your Windows user name - you can blank it out before you post them.
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: From the ZIP name or the first line of sourcegta4.log.
+      placeholder: "0.18.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: gta
+    attributes:
+      label: Grand Theft Auto IV
+      options:
+        - 1.2.0.59, Steam
+        - 1.2.0.59, Rockstar Games Launcher
+        - 1.2.0.59, other
+        - Another version
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: css
+    attributes:
+      label: Counter-Strike Source
+      options:
+        - Files unpacked (cstrike\models\weapons\v_rif_ak47.mdl is there)
+        - Steam, files in .vpk archives (does not work yet)
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: story
+    attributes:
+      label: Story
+      options:
+        - Grand Theft Auto IV
+        - The Lost and Damned
+        - The Ballad of Gay Tony
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead (crash, freeze, wrong behaviour ...)?
+    validations:
+      required: true
+  - type: input
+    id: mission
+    attributes:
+      label: Mission (if any)
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other GTA IV mods
+      description: ScriptHook, FusionFix, ENB, trainers ... or "none".
+  - type: textarea
+    id: log
+    attributes:
+      label: sourcegta4.log
+      description: Drag the file into this box (or paste its text).
+    validations:
+      required: true
+  - type: checkboxes
+    id: readme
+    attributes:
+      label: Checks
+      options:
+        - label: I have read the README (requirements, SmartScreen / antivirus section).
+          required: true
