@@ -20,12 +20,15 @@ of the mod:
 
 | Works in the game | |
 |---|---|
-| Stories | Grand Theft Auto IV, The Lost and Damned |
+| Open city of | Grand Theft Auto IV, The Lost and Damned |
 | Guns, 16 of 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, Galil, AK-47, M4A1, AUG, Scout, SG550, M249 |
 | Other weapons | knife, HE, flash and smoke grenades, C4 planted and blown up |
 | The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K` |
 
-**Not tried in the game yet:** P228, Five-SeveN, TMP, P90, FAMAS, SG552, AWP and G3SG1 in a fight, the console, The Ballad of
+**THE MISSIONS HAVE NOT BEEN TESTED YET.** The mod was played in the open city. A mission may behave oddly or not be possible to
+finish: press `]` to go back to GTA IV for it, and keep a copy of your saves.
+
+**Not tried in the game yet either:** P228, Five-SeveN, TMP, P90, FAMAS, SG552, AWP and G3SG1 in a fight, the console, The Ballad of
 Gay Tony, GTA IV from Steam or the Rockstar Games Launcher, and what is new in 0.17.0 and 0.18.0: choosing the spraypaint and
 the new options (keys, name, brightness). These were checked only by the mod's own automatic tests, except for the Steam and
 Rockstar versions, which were not checked at all.
