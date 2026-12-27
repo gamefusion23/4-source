@@ -19,32 +19,24 @@ of the mod:
 | Open city of | Grand Theft Auto IV, The Lost and Damned |
 | Guns, 20 of 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, P90, Galil, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
 | Other weapons | knife, HE, flash and smoke grenades, C4 planted and blown up |
-| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, the console command `mission`, teleport `U` on foot and in vehicles, enemies losing sight of you in smoke, your Counter-Strike character seen from outside |
+| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, enemies losing sight of you in smoke, your Counter-Strike character seen from outside |
 
 **MISSIONS: ONLY 7 OF 84 HAVE BEEN PLAYED TO THEIR END WITH THE MOD:** Bleed Out, Hostile Negotiation, Blow Your Cover,
-Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout. They were started with the console command `mission`, not by
-playing the story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover and The Snow Storm
+Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout. They were started one by one for the test, not by playing the
+story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover and The Snow Storm
 start and can be played, but were not finished. **All other missions have not been tested.** If one behaves oddly, press `]` to go
 back to GTA IV, and keep a copy of your saves.
 
 **Not tried in the game yet:** P228, Five-SeveN, TMP and FAMAS in a fight, the keys `[` and `` ` `` for the character, The Ballad of Gay
 Tony, GTA IV from Steam or the Rockstar Games Launcher, choosing the spraypaint and most of the new options.
 
-**Known problems, not solved yet:**
-- GTA IV crashed three times in the author's tests: once in the open city, once right after a mission's first cutscene, once
-  while loading a save after DISCONNECT. It hung once while another window was in front. The causes are not known.
-- Now and then the hero stands still for a moment in a fight.
-
 ### WHAT IS NEW
 - **Your Counter-Strike character instead of Niko** in vehicles, cutscenes and in third person.
-- **Start a mission by its name or number:** `~`, then `mission 44`. `mission` alone shows the list of 84. Nothing can be saved
-  after that until you load a game.
-- **Teleport to the marker** you set on GTA IV's map: `U`, on foot or in a vehicle.
 - **Radar and map in the style of Counter-Strike: Source,** with your friends and your enemies. People of the story have their names.
 - **Smoke hides you:** GTA IV's people and police do not see through a smoke grenade.
 - Mission guards with a gun are called Gunman, not Civilian. Kills count at once.
 - The team is asked for only once after loading. `M` changes it.
-- Fixed: a mission could not be started again after it failed; the Counter-Strike view dropped out for a moment on the right mouse
+- Fixed: the Counter-Strike view dropped out for a moment on the right mouse
   button; a fist blow held the hero; a mission's rocket launcher could not be used.
 
 ### DISCLAIMER
@@ -57,7 +49,7 @@ games. It is not affiliated with, endorsed by, or sponsored by Valve, Rockstar G
 and copyrights belong to their respective owners. If you are a rights holder and have a question, please open an issue.
 
 ### DOWNLOAD
-[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.28.3.zip` under
+[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.28.4.zip` under
 **Assets** at the bottom. Do not take "Source code": the mod is not in it.
 
 ### INSTALL
@@ -106,10 +98,10 @@ Delete the mod's folder and `%LOCALAPPDATA%\SourceGTA4`. The game folders were n
 | Открытый город | Grand Theft Auto IV, The Lost and Damned |
 | Стволы, 20 из 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, P90, Galil, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
 | Другое оружие | нож, HE, флешка, дым, C4 (заложена и взорвана) |
-| Остальное | вид от первого лица, движение, выбор команды, покупка, деньги за убийства, смерть и возвращение, меню паузы, спрей, включение и выключение на `Ъ`, загрузка другого сохранения, `K`, команда консоли `mission`, телепорт на `U` пешком и на транспорте, дым скрывает вас от врагов, боец CS вместо Нико со стороны |
+| Остальное | вид от первого лица, движение, выбор команды, покупка, деньги за убийства, смерть и возвращение, меню паузы, спрей, включение и выключение на `Ъ`, загрузка другого сохранения, `K`, дым скрывает вас от врагов, боец CS вместо Нико со стороны |
 
 **МИССИИ: ДО КОНЦА С МОДОМ СЫГРАНЫ ТОЛЬКО 7 ИЗ 84:** Bleed Out, Hostile Negotiation, Blow Your Cover, Babysitting,
-Waste Not Want Knots, Museum Piece, Late Checkout. Их запускали командой консоли `mission`, а не проходили сюжет по порядку, и
+Waste Not Want Knots, Museum Piece, Late Checkout. Их запускали по одной для проверки, а не проходили сюжет по порядку, и
 не подтверждено, что игра засчитала их пройденными. Three Leaf Clover и The Snow Storm начинаются и играются, но до конца не
 доведены. **Остальные миссии не проверены.** Если миссия ведёт себя странно, нажмите `Ъ`, чтобы вернуться к обычной GTA IV, и
 храните копию сохранений.
@@ -117,20 +109,11 @@ Waste Not Want Knots, Museum Piece, Late Checkout. Их запускали ко�
 **В игре ещё не пробовали:** P228, Five-SeveN, TMP и FAMAS в бою, клавиши `Х` (`[`) и `Ё` для выбора бойца, The Ballad of Gay Tony,
 GTA IV из Steam и Rockstar Games Launcher, выбор спрея и большую часть новых настроек.
 
-**Известные проблемы, ещё не решены:**
-- У автора GTA IV вылетела три раза: в открытом городе, сразу после первой сцены миссии и при загрузке после DISCONNECT. Один
-  раз она зависла, когда впереди было другое окно. Причины неизвестны.
-- Изредка герой на миг замирает в бою.
-
 ### ЧТО НОВОГО ПОСЛЕ 0.18.0
 - Боец CS вместо Нико в машине, в роликах и от третьего лица.
-- Запуск миссии по имени или номеру: `~`, потом `mission 44`. Просто `mission` покажет список. После этого нельзя сохраняться,
-  пока вы не загрузите игру.
-- Телепорт к метке на карте GTA IV: `U` (`Г`), пешком или на транспорте.
 - Радар и карта в стиле CS: Source, на них видны друзья и враги.
 - Люди и полиция GTA IV не видят сквозь дымовую гранату.
 - Выбор команды только один раз после загрузки, сменить её можно на `M`.
-- Проваленную миссию можно начать снова.
 
 ### ДИСКЛЕЙМЕР
 4 Source: некоммерческий фанатский проект, сделанный в учебных, исследовательских и экспериментальных целях. Он бесплатный,
@@ -139,7 +122,7 @@ GTA IV из Steam и Rockstar Games Launcher, выбор спрея и боль�
 Все права и товарные знаки принадлежат их владельцам.
 
 ### СКАЧАТЬ
-[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.28.3.zip`
+[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.28.4.zip`
 внизу, в разделе **Assets**. «Source code» не скачивайте: мода там нет.
 
 ### УСТАНОВКА

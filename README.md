@@ -1,4 +1,4 @@
-# 4 Source 0.28.3
+# 4 Source 0.28.4
 
 **Counter-Strike: Source inside GTA IV, by GameFusion**
 
@@ -23,21 +23,16 @@ of the mod:
 | Open city of | Grand Theft Auto IV, The Lost and Damned |
 | Guns, 20 of 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, P90, Galil, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
 | Other weapons | knife, HE, flash and smoke grenades, C4 planted and blown up |
-| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, the console command `mission`, teleport `U` on foot and in vehicles, enemies losing sight of you in smoke, your Counter-Strike character seen from outside |
+| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, enemies losing sight of you in smoke, your Counter-Strike character seen from outside |
 
 **MISSIONS: ONLY 7 OF 84 HAVE BEEN PLAYED TO THEIR END WITH THE MOD:** Bleed Out, Hostile Negotiation, Blow Your Cover,
-Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout. They were started with the console command `mission`, not by
-playing the story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover and The Snow Storm
+Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout. They were started one by one for the test, not by playing the
+story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover and The Snow Storm
 start and can be played, but were not finished. **All other missions have not been tested.** If one behaves oddly, press `]` to go
 back to GTA IV, and keep a copy of your saves.
 
 **Not tried in the game yet:** P228, Five-SeveN, TMP and FAMAS in a fight, the keys `[` and `` ` `` for the character, The Ballad of Gay
 Tony, GTA IV from Steam or the Rockstar Games Launcher, choosing the spraypaint and most of the new options.
-
-**Known problems, not solved yet:**
-- GTA IV crashed three times in the author's tests: once in the open city, once right after a mission's first cutscene, once
-  while loading a save after DISCONNECT. It hung once while another window was in front. The causes are not known.
-- Now and then the hero stands still for a moment in a fight.
 
 # DISCLAIMER
 
@@ -79,14 +74,11 @@ compare the ZIP with the SHA-256 sum given with the release.
 
 **New since 0.18.0**
 - **Your Counter-Strike character instead of Niko** in vehicles, cutscenes and in third person.
-- **Start a mission by its name or number:** `~`, then `mission 44`. `mission` alone shows the list of 84. Nothing can be saved
-  after that until you load a game.
-- **Teleport to the marker** you set on GTA IV's map: `U`, on foot or in a vehicle.
 - **Radar and map in the style of Counter-Strike: Source,** with your friends and your enemies. People of the story have their names.
 - **Smoke hides you:** GTA IV's people and police do not see through a smoke grenade.
 - Mission guards with a gun are called Gunman, not Civilian. Kills count at once.
 - The team is asked for only once after loading. `M` changes it.
-- Fixed: a mission could not be started again after it failed; the Counter-Strike view dropped out for a moment on the right mouse
+- Fixed: the Counter-Strike view dropped out for a moment on the right mouse
   button; a fist blow held the hero; a mission's rocket launcher could not be used.
 
 ## What is in it
@@ -103,7 +95,7 @@ compare the ZIP with the SHA-256 sum given with the release.
 - **The Lost and Damned** works too: the guns of the episodes are replaced as well.
 
 **What is the mod's own and not from Counter-Strike: Source:** you start with $1,000,000 and money has no limit, every kill
-is paid, the console commands `mission`, `islands` and `teleport`, the word Gunman, and the keys `K`, `L`, `U`, `[` and `` ` `` below.
+is paid, the word Gunman, and the keys `K`, `L`, `[` and `` ` `` below.
 
 ## Keys
 All keys except `Esc`, `~` and `]` can be changed: `Esc`, OPTIONS, Keyboard.
@@ -128,7 +120,6 @@ All keys except `Esc`, `~` and `]` can be changed: `Esc`, OPTIONS, Keyboard.
 | `F5` | screenshot |
 | `K` | invincible on / off (the mod's own) |
 | `L` | police off / on (the mod's own) |
-| `U` | teleport to the marker on GTA IV's map (the mod's own) |
 | `Esc` | pause menu. The world does not stop, as in Counter-Strike: Source |
 | `~` | console |
 | `[` with Counter-Strike off | the next Counter-Strike character, then Niko (the mod's own) |
@@ -141,9 +132,6 @@ GTA IV's own map, saving and settings: press `]` first, then `Esc`.
 first: change it under Multiplayer. What is grey there belongs to GTA IV or does not exist in the mod.
 
 Console examples: `sv_cheats 1`, `give weapon_awp`, `impulse 101`, `sv_gravity 400`, `bind k "buy ak47"`, `cvarlist`.
-
-The mod's own: `mission` (the list), `mission 44` or `mission Waste Not Want Knots` (on foot, no other mission going on), `islands`
-(all islands open), `teleport`. After `mission` and `islands` saving is shut until you load a game, so your story stays as it was.
 
 Your settings are kept in `%LOCALAPPDATA%\SourceGTA4\config.cfg`. The mod starts GTA IV in English. For another language open
 `%LOCALAPPDATA%\SourceGTA4\launcher.ini` and write, under `[game]`, `language=ru-RU` (or `fr-FR`, `de-DE`, `it-IT`, `es-ES`,
