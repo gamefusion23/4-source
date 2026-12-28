@@ -11,33 +11,25 @@
 - **WINDOWS 10 OR 11.**
 
 ### WHAT HAS BEEN TESTED
-Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.28.3
+Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.37.3
 of the mod:
 
 | Works in the game | |
 |---|---|
 | Open city of | Grand Theft Auto IV, The Lost and Damned |
-| Guns, 20 of 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, P90, Galil, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
+| Guns, all 24 | Glock, USP, P228, Desert Eagle, Five-SeveN, Dual Elites, M3, XM1014, MAC-10, TMP, MP5, UMP45, P90, Galil, FAMAS, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
 | Other weapons | knife, HE, flash and smoke grenades, C4 planted and blown up |
-| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, enemies losing sight of you in smoke, your Counter-Strike character seen from outside |
+| The rest | first-person view, movement, choice of a team, buying, money for kills, death and return, pause menu, spraypaint, `]` on and off, loading another save, `K`, enemies losing sight of you in smoke, your Counter-Strike character seen from outside, his face moving when he speaks, the key `[` |
 
-**MISSIONS: ONLY 7 OF 84 HAVE BEEN PLAYED TO THEIR END WITH THE MOD:** Bleed Out, Hostile Negotiation, Blow Your Cover,
-Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout. They were started one by one for the test, not by playing the
-story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover and The Snow Storm
-start and can be played, but were not finished. **All other missions have not been tested.** If one behaves oddly, press `]` to go
+**MISSIONS: ONLY 9 OF 84 HAVE BEEN PLAYED TO THEIR END WITH THE MOD:** Bleed Out, Hostile Negotiation, Blow Your Cover,
+Babysitting, Waste Not Want Knots, Museum Piece, Late Checkout, Undertaker, Dining Out. The last mission was played to its
+last cutscene in both endings, but not from its beginning. They were started one by one for the test, not by playing the
+story in order, and it is not confirmed that the game counted them as passed. Three Leaf Clover, The Snow Storm, Russian
+Revolution and Deconstruction for Beginners start and can be played, but were not finished. **All other missions have not been tested.** If one behaves oddly, press `]` to go
 back to GTA IV, and keep a copy of your saves.
 
-**Not tried in the game yet:** P228, Five-SeveN, TMP and FAMAS in a fight, the keys `[` and `` ` `` for the character, The Ballad of Gay
+**Not tried in the game yet:** the key `` ` `` for the character, The Ballad of Gay
 Tony, GTA IV from Steam or the Rockstar Games Launcher, choosing the spraypaint and most of the new options.
-
-### WHAT IS NEW
-- **Your Counter-Strike character instead of Niko** in vehicles, cutscenes and in third person.
-- **Radar and map in the style of Counter-Strike: Source,** with your friends and your enemies. People of the story have their names.
-- **Smoke hides you:** GTA IV's people and police do not see through a smoke grenade.
-- Mission guards with a gun are called Gunman, not Civilian. Kills count at once.
-- The team is asked for only once after loading. `M` changes it.
-- Fixed: the Counter-Strike view dropped out for a moment on the right mouse
-  button; a fist blow held the hero; a mission's rocket launcher could not be used.
 
 ### DISCLAIMER
 4 Source is a non-commercial fan project made for educational, research and experimental purposes: to study how two game
@@ -49,7 +41,7 @@ games. It is not affiliated with, endorsed by, or sponsored by Valve, Rockstar G
 and copyrights belong to their respective owners. If you are a rights holder and have a question, please open an issue.
 
 ### DOWNLOAD
-[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.28.4.zip` under
+[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.37.3.zip` under
 **Assets** at the bottom. Do not take "Source code": the mod is not in it.
 
 ### INSTALL
@@ -91,29 +83,24 @@ Delete the mod's folder and `%LOCALAPPDATA%\SourceGTA4`. The game folders were n
 - **WINDOWS 10 ИЛИ 11.**
 
 ### ЧТО ПРОВЕРЕНО
-Автор играл на Windows 11 с GTA IV 1.2.0.59 и Counter-Strike: Source 1.0.0.34, версии мода от 0.5.1 до 0.28.3:
+Автор играл на Windows 11 с GTA IV 1.2.0.59 и Counter-Strike: Source 1.0.0.34, версии мода от 0.5.1 до 0.37.3:
 
 | Работает в игре | |
 |---|---|
 | Открытый город | Grand Theft Auto IV, The Lost and Damned |
-| Стволы, 20 из 24 | Glock, USP, Desert Eagle, Dual Elites, M3, XM1014, MAC-10, MP5, UMP45, P90, Galil, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
+| Стволы, все 24 | Glock, USP, P228, Desert Eagle, Five-SeveN, Dual Elites, M3, XM1014, MAC-10, TMP, MP5, UMP45, P90, Galil, FAMAS, AK-47, SG552, M4A1, AUG, Scout, AWP, SG550, G3SG1, M249 |
 | Другое оружие | нож, HE, флешка, дым, C4 (заложена и взорвана) |
-| Остальное | вид от первого лица, движение, выбор команды, покупка, деньги за убийства, смерть и возвращение, меню паузы, спрей, включение и выключение на `Ъ`, загрузка другого сохранения, `K`, дым скрывает вас от врагов, боец CS вместо Нико со стороны |
+| Остальное | вид от первого лица, движение, выбор команды, покупка, деньги за убийства, смерть и возвращение, меню паузы, спрей, включение и выключение на `Ъ`, загрузка другого сохранения, `K`, дым скрывает вас от врагов, боец CS вместо Нико со стороны, его лицо двигается, когда он говорит, клавиша `Х` (`[`) |
 
-**МИССИИ: ДО КОНЦА С МОДОМ СЫГРАНЫ ТОЛЬКО 7 ИЗ 84:** Bleed Out, Hostile Negotiation, Blow Your Cover, Babysitting,
-Waste Not Want Knots, Museum Piece, Late Checkout. Их запускали по одной для проверки, а не проходили сюжет по порядку, и
-не подтверждено, что игра засчитала их пройденными. Three Leaf Clover и The Snow Storm начинаются и играются, но до конца не
-доведены. **Остальные миссии не проверены.** Если миссия ведёт себя странно, нажмите `Ъ`, чтобы вернуться к обычной GTA IV, и
+**МИССИИ: ДО КОНЦА С МОДОМ СЫГРАНЫ ТОЛЬКО 9 ИЗ 84:** Bleed Out, Hostile Negotiation, Blow Your Cover, Babysitting,
+Waste Not Want Knots, Museum Piece, Late Checkout, Undertaker, Dining Out. Последняя миссия доведена до последней сцены в обеих
+концовках, но не с самого начала. Миссии запускали по одной для проверки, а не проходили сюжет по порядку, и
+не подтверждено, что игра засчитала их пройденными. Three Leaf Clover, The Snow Storm, Russian Revolution и Deconstruction for
+Beginners начинаются и играются, но до конца не доведены. **Остальные миссии не проверены.** Если миссия ведёт себя странно, нажмите `Ъ`, чтобы вернуться к обычной GTA IV, и
 храните копию сохранений.
 
-**В игре ещё не пробовали:** P228, Five-SeveN, TMP и FAMAS в бою, клавиши `Х` (`[`) и `Ё` для выбора бойца, The Ballad of Gay Tony,
+**В игре ещё не пробовали:** клавишу `Ё`, которая возвращает Нико, The Ballad of Gay Tony,
 GTA IV из Steam и Rockstar Games Launcher, выбор спрея и большую часть новых настроек.
-
-### ЧТО НОВОГО ПОСЛЕ 0.18.0
-- Боец CS вместо Нико в машине, в роликах и от третьего лица.
-- Радар и карта в стиле CS: Source, на них видны друзья и враги.
-- Люди и полиция GTA IV не видят сквозь дымовую гранату.
-- Выбор команды только один раз после загрузки, сменить её можно на `M`.
 
 ### ДИСКЛЕЙМЕР
 4 Source: некоммерческий фанатский проект, сделанный в учебных, исследовательских и экспериментальных целях. Он бесплатный,
@@ -122,7 +109,7 @@ GTA IV из Steam и Rockstar Games Launcher, выбор спрея и боль�
 Все права и товарные знаки принадлежат их владельцам.
 
 ### СКАЧАТЬ
-[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.28.4.zip`
+[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.37.3.zip`
 внизу, в разделе **Assets**. «Source code» не скачивайте: мода там нет.
 
 ### УСТАНОВКА
