@@ -1,4 +1,4 @@
-# 4 Source 0.37.3
+# 4 Source 0.37.5
 
 **Counter-Strike: Source inside GTA IV, by GameFusion**
 
@@ -15,7 +15,7 @@ either.**
 
 # WHAT HAS BEEN TESTED
 
-Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.37.3
+Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.37.5
 of the mod:
 
 | Works in the game | |
@@ -33,7 +33,8 @@ Revolution and Deconstruction for Beginners start and can be played, but were no
 back to GTA IV, and keep a copy of your saves.
 
 **Not tried in the game yet:** the key `` ` `` for the character, The Ballad of Gay
-Tony, GTA IV from Steam or the Rockstar Games Launcher, choosing the spraypaint and most of the new options.
+Tony, the Rockstar Games Launcher, choosing the spraypaint and most of the new options. **GTA IV from Steam:** the author does
+not have it; one player has written that the mod starts with it.
 
 # DISCLAIMER
 
@@ -61,7 +62,9 @@ radar, pause menu and console.
 2. Start `SourceGTA4.exe`. It looks for both games by itself. If it does not find one, it asks you once for its folder:
    GTA IV is the folder with `GTAIV.exe`, Counter-Strike: Source is the folder with the `cstrike` folder.
 3. Start a new game or load your save. It begins as the usual GTA IV.
-4. Press **`]`** (on a Russian keyboard `Ъ`) and choose a team. Press it again to go back to GTA IV.
+4. Press **`]`** (on a Russian keyboard `Ъ`; on any keyboard the second key to the right of `P`) and choose a team. Now you play
+   by the rules of Counter-Strike: Source. Press it again to go back to GTA IV. **The key beside it, `[`, changes only the look of
+   your character.**
 
 You can also give the folders yourself:
 `SourceGTA4.exe --gta "<GTA IV folder>" --css "<Counter-Strike: Source folder>"`

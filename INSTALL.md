@@ -11,7 +11,7 @@
 - **WINDOWS 10 OR 11.**
 
 ### WHAT HAS BEEN TESTED
-Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.37.3
+Played by the author on Windows 11 with GTA IV 1.2.0.59 and Counter-Strike: Source 1.0.0.34, in versions 0.5.1 to 0.37.5
 of the mod:
 
 | Works in the game | |
@@ -29,7 +29,8 @@ Revolution and Deconstruction for Beginners start and can be played, but were no
 back to GTA IV, and keep a copy of your saves.
 
 **Not tried in the game yet:** the key `` ` `` for the character, The Ballad of Gay
-Tony, GTA IV from Steam or the Rockstar Games Launcher, choosing the spraypaint and most of the new options.
+Tony, the Rockstar Games Launcher, choosing the spraypaint and most of the new options. **GTA IV from Steam:** the author does
+not have it; one player has written that the mod starts with it.
 
 ### DISCLAIMER
 4 Source is a non-commercial fan project made for educational, research and experimental purposes: to study how two game
@@ -41,7 +42,7 @@ games. It is not affiliated with, endorsed by, or sponsored by Valve, Rockstar G
 and copyrights belong to their respective owners. If you are a rights holder and have a question, please open an issue.
 
 ### DOWNLOAD
-[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.37.3.zip` under
+[Open the release page](https://github.com/gamefusion23/4-source/releases/latest) and take `4-Source-0.37.5.zip` under
 **Assets** at the bottom. Do not take "Source code": the mod is not in it.
 
 ### INSTALL
@@ -55,7 +56,8 @@ and copyrights belong to their respective owners. If you are a rights holder and
    - GTA IV: the folder with `GTAIV.exe`;
    - Counter-Strike: Source: the folder with the `cstrike` folder.
 6. Start a new game or load your save. It begins as the usual GTA IV.
-7. Press `]` and choose a team. Press it again to go back to GTA IV.
+7. Press `]` (on any keyboard the second key to the right of `P`) and choose a team. Press it again to go back to GTA IV.
+   Counter-Strike: Source itself is not started: its weapons, menus and rules appear inside GTA IV.
 
 ### IF IT DOES NOT WORK
 | Problem | What to do |
@@ -64,6 +66,7 @@ and copyrights belong to their respective owners. If you are a rights holder and
 | "This CS: Source keeps its files in .vpk archives" | This is the Steam version. The mod cannot read it yet. |
 | The antivirus removed the exe or the dll | The mod loads a DLL into the game, and some antivirus programs warn about that. Compare the ZIP with the SHA-256 sum on the release page, then restore the file. |
 | A game was moved to another folder | Delete `%LOCALAPPDATA%\SourceGTA4\launcher.ini` and start the mod again. |
+| Only the character changes | That is the key `[`. Press `]`, the second key to the right of `P`, and choose a team. |
 | The key `]` does nothing | Check that you started the game with `SourceGTA4.exe`. |
 | No map, no saving | They are GTA IV's own: press `]`, then `Esc`. |
 | The game crashes | Try without other mods (ScriptHook, FusionFix, ENB, trainers). |
@@ -83,7 +86,7 @@ Delete the mod's folder and `%LOCALAPPDATA%\SourceGTA4`. The game folders were n
 - **WINDOWS 10 ИЛИ 11.**
 
 ### ЧТО ПРОВЕРЕНО
-Автор играл на Windows 11 с GTA IV 1.2.0.59 и Counter-Strike: Source 1.0.0.34, версии мода от 0.5.1 до 0.37.3:
+Автор играл на Windows 11 с GTA IV 1.2.0.59 и Counter-Strike: Source 1.0.0.34, версии мода от 0.5.1 до 0.37.5:
 
 | Работает в игре | |
 |---|---|
@@ -100,7 +103,8 @@ Beginners начинаются и играются, но до конца не д
 храните копию сохранений.
 
 **В игре ещё не пробовали:** клавишу `Ё`, которая возвращает Нико, The Ballad of Gay Tony,
-GTA IV из Steam и Rockstar Games Launcher, выбор спрея и большую часть новых настроек.
+Rockstar Games Launcher, выбор спрея и большую часть новых настроек. **GTA IV из Steam:** у автора её нет; один игрок написал,
+что с ней мод запускается.
 
 ### ДИСКЛЕЙМЕР
 4 Source: некоммерческий фанатский проект, сделанный в учебных, исследовательских и экспериментальных целях. Он бесплатный,
@@ -109,7 +113,7 @@ GTA IV из Steam и Rockstar Games Launcher, выбор спрея и боль�
 Все права и товарные знаки принадлежат их владельцам.
 
 ### СКАЧАТЬ
-[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.37.3.zip`
+[Откройте страницу релиза](https://github.com/gamefusion23/4-source/releases/latest) и скачайте `4-Source-0.37.5.zip`
 внизу, в разделе **Assets**. «Source code» не скачивайте: мода там нет.
 
 ### УСТАНОВКА
@@ -124,7 +128,8 @@ GTA IV из Steam и Rockstar Games Launcher, выбор спрея и боль�
    - GTA IV: папку, где лежит `GTAIV.exe`;
    - Counter-Strike: Source: папку, где лежит папка `cstrike`.
 6. Начните новую игру или загрузите сохранение. Сначала идёт обычная GTA IV.
-7. Нажмите `Ъ` (`]`) и выберите команду. Та же клавиша ещё раз вернёт обычную GTA IV.
+7. Нажмите `Ъ` (`]`, вторая клавиша справа от `З`) и выберите команду. Та же клавиша ещё раз вернёт обычную GTA IV.
+   Сама Counter-Strike: Source не запускается: её оружие, меню и правила появляются внутри GTA IV.
 
 ### ЕСЛИ НЕ РАБОТАЕТ
 | Проблема | Что делать |
@@ -133,6 +138,7 @@ GTA IV из Steam и Rockstar Games Launcher, выбор спрея и боль�
 | «В этой CS Source файлы лежат в архивах .vpk» | Это версия из Steam. Мод её пока не читает. |
 | Антивирус удалил exe или dll | Мод загружает DLL в игру, и некоторые антивирусы на это ругаются. Сверьте ZIP с суммой SHA-256 на странице релиза и восстановите файл. |
 | Игра переехала в другую папку | Удалите `%LOCALAPPDATA%\SourceGTA4\launcher.ini` и запустите мод снова. |
+| Меняется только облик героя | Это клавиша `Х` (`[`). Нажмите `Ъ` (`]`) и выберите команду. |
 | Клавиша `Ъ` не действует | Проверьте, что игра запущена через `SourceGTA4.exe`. |
 | Нет карты и сохранения | Они в самой GTA IV: нажмите `Ъ`, потом `Esc`. |
 | GTA IV стала английской | В `%LOCALAPPDATA%\SourceGTA4\launcher.ini`, в разделе `[game]`, напишите `language=ru-RU`. |
